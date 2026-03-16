@@ -6,6 +6,60 @@
     <title>Q4Practice2</title>
 </head>
 <body>
-    
+    <h1>Switch Statement</h1>
+
+     <button type = "btn btn-success" onclick="teamRank()">Rank</button>
+    <script>
+
+        let team = "Blue";
+
+        switch (team){
+            case "Green" :
+                alert ("Go Green Hornets!");
+                break;
+
+            case "Blue" :
+                alert ("Go Blue Bears Fight and Win, Hoo Ha! Hoo Ha!")   
+                break ; 
+
+            case "Red" :
+                alert ("Go Red Bulldogs! Laban!")    
+                break ; 
+
+            case "Yellow" :
+                alert ("Go Tigers! Go Tigers! Go go go go go Tigers!")   
+                break ; 
+
+            default :
+            alert ("No team found."); 
+        }
+
+        function teamRank (){
+            let rank = "1st";
+
+            switch (rank){
+                case "1st":
+                    message = "Blue Bears Champion!";
+                    break; 
+                case "2nd":
+                    message = "Green Hornets 2nd Place!";
+                    break; 
+                case "3rd":
+                    message = "Red Bulldogs 3rd Place!";
+                    break; 
+                case "4th":
+                    message = "Yellow Tigers 4th Place!";
+                    break;
+                default:
+                    message = "Ranking could not be determined.";
+
+            }
+                alert(message);
+        }
+
+
+
+    </script>
+
 </body>
 </html>
